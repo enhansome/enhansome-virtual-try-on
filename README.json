@@ -70,7 +70,7 @@
                 "open_issues": 197,
                 "owner": "ashawkey",
                 "repo": "stable-dreamfusion",
-                "stars": 8884,
+                "stars": 8882,
                 "topics": [
                   "dreamfusion",
                   "gui",
@@ -98,7 +98,7 @@
                 "open_issues": 193,
                 "owner": "threestudio-project",
                 "repo": "threestudio",
-                "stars": 7077,
+                "stars": 7076,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:11.678Z"
@@ -1743,7 +1743,7 @@
             "open_issues": 4,
             "owner": "AMAP-ML",
             "repo": "Eevee",
-            "stars": 81,
+            "stars": 82,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:11.678Z"
@@ -2320,7 +2320,7 @@
             "open_issues": 55,
             "owner": "HumanAIGC",
             "repo": "OutfitAnyone",
-            "stars": 5978,
+            "stars": 5977,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:11.678Z"
@@ -2341,7 +2341,7 @@
             "open_issues": 8,
             "owner": "selfitcamera",
             "repo": "Outfit-Anyone-in-the-Wild",
-            "stars": 269,
+            "stars": 268,
             "topics": [
               "3d",
               "ai",
@@ -2399,7 +2399,7 @@
             "open_issues": 6,
             "owner": "openMVG",
             "repo": "awesome_3DReconstruction_list",
-            "stars": 4444,
+            "stars": 4443,
             "topics": [
               "3d-reconstruction",
               "awesome-list",
@@ -2428,7 +2428,7 @@
             "open_issues": 30,
             "owner": "ayushidalmia",
             "repo": "awesome-fashion-ai",
-            "stars": 1247,
+            "stars": 1248,
             "topics": [
               "awesome-list",
               "awesome-lists",
@@ -2456,7 +2456,7 @@
             "open_issues": 2,
             "owner": "3DFaceBody",
             "repo": "awesome-3dbody-papers",
-            "stars": 665,
+            "stars": 664,
             "topics": [
               "3d-body",
               "3d-pose",
@@ -2488,7 +2488,7 @@
             "open_issues": 7,
             "owner": "lzhbrian",
             "repo": "Cool-Fashion-Papers",
-            "stars": 640,
+            "stars": 641,
             "topics": [
               "artificial-intelligence",
               "awesome-list",
@@ -2620,7 +2620,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:42:51.003Z",
+    "last_updated": "2026-11-29T03:42:15.671Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.",
