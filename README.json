@@ -21,7 +21,7 @@
                 "open_issues": 461,
                 "owner": "lllyasviel",
                 "repo": "ControlNet",
-                "stars": 34161,
+                "stars": 34160,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:11.678Z"
@@ -70,7 +70,7 @@
                 "open_issues": 197,
                 "owner": "ashawkey",
                 "repo": "stable-dreamfusion",
-                "stars": 8882,
+                "stars": 8884,
                 "topics": [
                   "dreamfusion",
                   "gui",
@@ -98,7 +98,7 @@
                 "open_issues": 193,
                 "owner": "threestudio-project",
                 "repo": "threestudio",
-                "stars": 7076,
+                "stars": 7075,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:11.678Z"
@@ -500,7 +500,7 @@
                 "open_issues": 16,
                 "owner": "aimagelab",
                 "repo": "dress-code",
-                "stars": 665,
+                "stars": 666,
                 "topics": [
                   "artificial-intelligence",
                   "computer-vision",
@@ -605,7 +605,7 @@
                 "open_issues": 16,
                 "owner": "aimagelab",
                 "repo": "dress-code",
-                "stars": 665,
+                "stars": 666,
                 "topics": [
                   "artificial-intelligence",
                   "computer-vision",
@@ -671,7 +671,7 @@
                 "open_issues": 0,
                 "owner": "shadow2496",
                 "repo": "VITON-HD",
-                "stars": 1173,
+                "stars": 1174,
                 "topics": [
                   "clothing-agnostic-representation",
                   "deep-learning",
@@ -865,7 +865,7 @@
                 "open_issues": 88,
                 "owner": "levihsu",
                 "repo": "OOTDiffusion",
-                "stars": 6624,
+                "stars": 6623,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:11.678Z"
@@ -1877,7 +1877,7 @@
             "open_issues": 37,
             "owner": "svip-lab",
             "repo": "impersonator",
-            "stars": 1716,
+            "stars": 1715,
             "topics": [
               "gan",
               "pose",
@@ -2320,7 +2320,7 @@
             "open_issues": 55,
             "owner": "HumanAIGC",
             "repo": "OutfitAnyone",
-            "stars": 5977,
+            "stars": 5976,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:11.678Z"
@@ -2399,7 +2399,7 @@
             "open_issues": 6,
             "owner": "openMVG",
             "repo": "awesome_3DReconstruction_list",
-            "stars": 4443,
+            "stars": 4442,
             "topics": [
               "3d-reconstruction",
               "awesome-list",
@@ -2620,7 +2620,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:42:15.671Z",
+    "last_updated": "2026-11-30T04:10:37.655Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.",
@@ -2628,7 +2628,7 @@
       "id": 273734636,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-24T01:25:03Z",
+      "last_commit": "2026-11-29T20:55:03Z",
       "open_issues": 6,
       "owner": "minar09",
       "repo": "awesome-virtual-try-on",
@@ -2656,7 +2656,7 @@
         "vton"
       ]
     },
-    "original_repository_sha": "f125f8202f57f9cf6e8b1a1fe573e3404e462107",
+    "original_repository_sha": "43f2345ee65077d79c3292d82cf370cae2191b6a",
     "enhanced_repository": "enhansome/enhansome-virtual-try-on",
     "enhanced_repository_description": null,
     "title": "A Curated List of Awesome Virtual Try-on (VTON) Research! with stars"
