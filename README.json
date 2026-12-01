@@ -21,7 +21,7 @@
                 "open_issues": 461,
                 "owner": "lllyasviel",
                 "repo": "ControlNet",
-                "stars": 34160,
+                "stars": 34159,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:11.678Z"
@@ -70,7 +70,7 @@
                 "open_issues": 197,
                 "owner": "ashawkey",
                 "repo": "stable-dreamfusion",
-                "stars": 8884,
+                "stars": 8885,
                 "topics": [
                   "dreamfusion",
                   "gui",
@@ -216,7 +216,7 @@
                 "open_issues": 1,
                 "owner": "rlawjdghek",
                 "repo": "StableVITON",
-                "stars": 1265,
+                "stars": 1264,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:11.678Z"
@@ -671,7 +671,7 @@
                 "open_issues": 0,
                 "owner": "shadow2496",
                 "repo": "VITON-HD",
-                "stars": 1174,
+                "stars": 1173,
                 "topics": [
                   "clothing-agnostic-representation",
                   "deep-learning",
@@ -1114,7 +1114,7 @@
                 "open_issues": 0,
                 "owner": "JyChen9811",
                 "repo": "DOC-VTON",
-                "stars": 61,
+                "stars": 62,
                 "topics": [
                   "auxiliary-data",
                   "awesome-list",
@@ -2320,7 +2320,7 @@
             "open_issues": 55,
             "owner": "HumanAIGC",
             "repo": "OutfitAnyone",
-            "stars": 5976,
+            "stars": 5977,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:11.678Z"
@@ -2399,7 +2399,7 @@
             "open_issues": 6,
             "owner": "openMVG",
             "repo": "awesome_3DReconstruction_list",
-            "stars": 4442,
+            "stars": 4443,
             "topics": [
               "3d-reconstruction",
               "awesome-list",
@@ -2428,7 +2428,7 @@
             "open_issues": 30,
             "owner": "ayushidalmia",
             "repo": "awesome-fashion-ai",
-            "stars": 1248,
+            "stars": 1249,
             "topics": [
               "awesome-list",
               "awesome-lists",
@@ -2620,7 +2620,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:10:37.655Z",
+    "last_updated": "2026-12-01T11:44:28.354Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.",
@@ -2632,7 +2632,7 @@
       "open_issues": 6,
       "owner": "minar09",
       "repo": "awesome-virtual-try-on",
-      "stars": 3234,
+      "stars": 3236,
       "topics": [
         "2d-virtual-try-on",
         "3d-virtual-try-on",
