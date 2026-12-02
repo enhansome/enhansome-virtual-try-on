@@ -21,7 +21,7 @@
                 "open_issues": 461,
                 "owner": "lllyasviel",
                 "repo": "ControlNet",
-                "stars": 34159,
+                "stars": 34163,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:11.678Z"
@@ -42,7 +42,7 @@
                 "open_issues": 45,
                 "owner": "sail-sg",
                 "repo": "EditAnything",
-                "stars": 3421,
+                "stars": 3420,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:11.678Z"
@@ -216,7 +216,7 @@
                 "open_issues": 1,
                 "owner": "rlawjdghek",
                 "repo": "StableVITON",
-                "stars": 1264,
+                "stars": 1263,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:11.678Z"
@@ -258,7 +258,7 @@
                 "open_issues": 14,
                 "owner": "zengjianhao",
                 "repo": "CAT-DM",
-                "stars": 141,
+                "stars": 140,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:11.678Z"
@@ -368,7 +368,7 @@
                 "open_issues": 19,
                 "owner": "cotton6",
                 "repo": "COTTON-size-does-matter",
-                "stars": 148,
+                "stars": 147,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:11.678Z"
@@ -1812,7 +1812,7 @@
             "open_issues": 4,
             "owner": "Xiaojiu-z",
             "repo": "Stable-Makeup",
-            "stars": 233,
+            "stars": 234,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:11.678Z"
@@ -2320,7 +2320,7 @@
             "open_issues": 55,
             "owner": "HumanAIGC",
             "repo": "OutfitAnyone",
-            "stars": 5977,
+            "stars": 5978,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:11.678Z"
@@ -2456,7 +2456,7 @@
             "open_issues": 2,
             "owner": "3DFaceBody",
             "repo": "awesome-3dbody-papers",
-            "stars": 664,
+            "stars": 665,
             "topics": [
               "3d-body",
               "3d-pose",
@@ -2620,7 +2620,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:44:28.354Z",
+    "last_updated": "2026-12-02T18:11:08.648Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.",
@@ -2628,8 +2628,8 @@
       "id": 273734636,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-29T20:55:03Z",
-      "open_issues": 6,
+      "last_commit": "2026-12-02T00:50:15Z",
+      "open_issues": 7,
       "owner": "minar09",
       "repo": "awesome-virtual-try-on",
       "stars": 3236,
@@ -2656,7 +2656,7 @@
         "vton"
       ]
     },
-    "original_repository_sha": "43f2345ee65077d79c3292d82cf370cae2191b6a",
+    "original_repository_sha": "5bcac117ddcf3b9ba400840450b62dc7887aa5dd",
     "enhanced_repository": "enhansome/enhansome-virtual-try-on",
     "enhanced_repository_description": null,
     "title": "A Curated List of Awesome Virtual Try-on (VTON) Research! with stars"
